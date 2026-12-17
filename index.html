@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini Titanium: Cost per Solved Task Calculator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>Cost per solved task: Gemini Titanium vs Neon vs Carbon</h1>
+  <p class="note">Demo data: published Google and Wiz figures from December 2026. This page makes no model calls.</p>
+
+  <section class="globals" aria-label="Tokens per attempt">
+    <label>Input tokens per attempt
+      <input type="number" id="tokIn" min="0" step="1000" value="100000">
+    </label>
+    <label>Output tokens per attempt
+      <input type="number" id="tokOut" min="0" step="1000" value="10000">
+    </label>
+  </section>
+
+  <section class="cards" id="cards" aria-live="polite"></section>
+
+  <p class="formula">cost per attempt = in_tokens / 1,000,000 × price_in + out_tokens / 1,000,000 × price_out<br>
+  cost per solved task = cost per attempt ÷ pass fraction &nbsp;·&nbsp; solved per $100 = 100 ÷ cost per solved task</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
